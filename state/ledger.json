@@ -140,9 +140,10 @@
     "published_at": "2026-11-29T10:55:07+00:00"
   },
   "20261124-majlis-ep003-greeting": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261124-majlis-ep003-greeting/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261124-majlis-ep003-greeting/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261124-majlis-ep003-greeting/cover.jpg",
+    "container_id": "17872082820696607"
   }
 }
