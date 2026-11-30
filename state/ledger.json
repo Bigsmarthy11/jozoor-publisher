@@ -150,9 +150,10 @@
     "published_at": "2026-11-29T15:31:53+00:00"
   },
   "20261130-sticky-ep005-potato-email": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261130-sticky-ep005-potato-email/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261130-sticky-ep005-potato-email/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261130-sticky-ep005-potato-email/cover.jpg",
+    "container_id": "17872272294696607"
   }
 }
