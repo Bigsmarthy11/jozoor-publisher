@@ -190,9 +190,10 @@
     "published_at": "2026-12-03T13:16:36+00:00"
   },
   "20261205-majlis-ep006-name-on-the-salad": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261205-majlis-ep006-name-on-the-salad/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261205-majlis-ep006-name-on-the-salad/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261205-majlis-ep006-name-on-the-salad/cover.jpg",
+    "container_id": "17873624019696607"
   }
 }
