@@ -200,10 +200,13 @@
     "published_at": "2026-12-05T10:06:39+00:00"
   },
   "20261206-sticky-ep006-love-you-bye": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261206-sticky-ep006-love-you-bye/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261206-sticky-ep006-love-you-bye/cover.jpg",
-    "container_id": "17874474972696607"
+    "container_id": "17874474972696607",
+    "media_id": "18124843631095154",
+    "permalink": "https://www.instagram.com/reel/Dgr-I9KTevp/",
+    "published_at": "2026-12-08T12:10:18+00:00"
   }
 }
