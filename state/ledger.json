@@ -210,9 +210,10 @@
     "published_at": "2026-12-08T12:10:18+00:00"
   },
   "20261209-majlis-ep007-ac-war": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261209-majlis-ep007-ac-war/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261209-majlis-ep007-ac-war/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261209-majlis-ep007-ac-war/cover.jpg",
+    "container_id": "17874780099696607"
   }
 }
