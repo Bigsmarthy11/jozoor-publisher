@@ -220,9 +220,10 @@
     "published_at": "2026-12-09T14:14:22+00:00"
   },
   "20261210-sticky-ep007-hiccups": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261210-sticky-ep007-hiccups/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261210-sticky-ep007-hiccups/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261210-sticky-ep007-hiccups/cover.jpg",
+    "container_id": "17875044834696607"
   }
 }
