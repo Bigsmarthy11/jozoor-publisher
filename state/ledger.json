@@ -230,9 +230,10 @@
     "published_at": "2026-12-10T12:20:36+00:00"
   },
   "20261208-diwaniya-ep006-forty-thousand-steps": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261208-diwaniya-ep006-forty-thousand-steps/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261208-diwaniya-ep006-forty-thousand-steps/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261208-diwaniya-ep006-forty-thousand-steps/cover.jpg",
+    "container_id": "17875321986696607"
   }
 }
