@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T20:32:18+00:00",
+  "at": "2026-12-12T16:30:18+00:00",
   "ready_scripts": 4,
-  "last_log": "[2026-12-12 00:32:18] run aborted: git pull -q failed: fatal: unable to access 'https://github.com/Bigsmarthy11/jozoor-publisher.git/': Could not resolve host: github.com"
+  "last_log": "[2026-12-12 20:30:18] run aborted: git pull -q failed: fatal: unable to access 'https://github.com/Bigsmarthy11/jozoor-publisher.git/': SSL connection timeout"
 }
