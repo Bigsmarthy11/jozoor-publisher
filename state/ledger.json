@@ -250,10 +250,13 @@
     "published_at": "2026-12-14T08:07:15+00:00"
   },
   "20261215-sticky-ep008-the-chair": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261215-sticky-ep008-the-chair/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261215-sticky-ep008-the-chair/cover.jpg",
-    "container_id": "17876589051696607"
+    "container_id": "17876589051696607",
+    "media_id": "17924935080464173",
+    "permalink": "https://www.instagram.com/reel/Dg9y8VRiNrI/",
+    "published_at": "2026-12-15T10:18:47+00:00"
   }
 }
