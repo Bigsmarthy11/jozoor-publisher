@@ -260,10 +260,13 @@
     "published_at": "2026-12-15T10:18:47+00:00"
   },
   "20261214-majlis-ep008-the-shade": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261214-majlis-ep008-the-shade/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261214-majlis-ep008-the-shade/cover.jpg",
-    "container_id": "17876606889696607"
+    "container_id": "17876606889696607",
+    "media_id": "18656735683035622",
+    "permalink": "https://www.instagram.com/reel/Dg9_QC0BbE3/",
+    "published_at": "2026-12-15T12:06:52+00:00"
   }
 }
