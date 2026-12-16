@@ -270,10 +270,13 @@
     "published_at": "2026-12-15T12:06:52+00:00"
   },
   "20261216-diwaniya-ep008-no-location": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261216-diwaniya-ep008-no-location/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261216-diwaniya-ep008-no-location/cover.jpg",
-    "container_id": "17876795034696607"
+    "container_id": "17876795034696607",
+    "media_id": "18173169271482454",
+    "permalink": "https://www.instagram.com/reel/DhAJkYqSEUe/",
+    "published_at": "2026-12-16T08:15:33+00:00"
   }
 }
