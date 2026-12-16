@@ -280,10 +280,13 @@
     "published_at": "2026-12-16T08:15:33+00:00"
   },
   "20261216-majlis-ep010-shake-the-cup": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261216-majlis-ep010-shake-the-cup/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261216-majlis-ep010-shake-the-cup/cover.jpg",
-    "container_id": "17876832903696607"
+    "container_id": "17876832903696607",
+    "media_id": "18081770456742100",
+    "permalink": "https://www.instagram.com/reel/DhAmlbIhT5v/",
+    "published_at": "2026-12-16T12:28:31+00:00"
   }
 }
