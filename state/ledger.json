@@ -290,9 +290,10 @@
     "published_at": "2026-12-16T12:28:31+00:00"
   },
   "20261217-sticky-ep009-lights-out": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261217-sticky-ep009-lights-out/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261217-sticky-ep009-lights-out/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261217-sticky-ep009-lights-out/cover.jpg",
+    "container_id": "17877026526696607"
   }
 }
