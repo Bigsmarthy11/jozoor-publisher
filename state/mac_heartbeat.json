@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T18:55:56+00:00",
-  "ready_scripts": 4,
-  "last_log": "[2026-12-16 22:55:56] queue already holds 4 unposted items (>= 4); nothing to do"
+  "at": "2026-12-17T10:27:11+00:00",
+  "ready_scripts": 6,
+  "last_log": "[2026-12-17 14:27:11] done in 219s"
 }
