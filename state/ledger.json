@@ -310,10 +310,13 @@
     "published_at": "2026-12-17T12:09:15+00:00"
   },
   "20261218-majlis-ep011-rain-day": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261218-majlis-ep011-rain-day/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261218-majlis-ep011-rain-day/cover.jpg",
-    "container_id": "17877216630696607"
+    "container_id": "17877216630696607",
+    "media_id": "18157250926506522",
+    "permalink": "https://www.instagram.com/reel/DhFV4regdJ2/",
+    "published_at": "2026-12-18T08:39:23+00:00"
   }
 }
