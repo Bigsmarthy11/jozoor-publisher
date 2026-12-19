@@ -320,10 +320,13 @@
     "published_at": "2026-12-18T08:39:23+00:00"
   },
   "20261219-sticky-ep010-revolving-door": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261219-sticky-ep010-revolving-door/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261219-sticky-ep010-revolving-door/cover.jpg",
-    "container_id": "17877445332696607"
+    "container_id": "17877445332696607",
+    "media_id": "18031988492947591",
+    "permalink": "https://www.instagram.com/reel/DhH5m11tMWX/",
+    "published_at": "2026-12-19T08:29:46+00:00"
   }
 }
