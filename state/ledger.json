@@ -340,9 +340,10 @@
     "published_at": "2026-12-20T12:10:50+00:00"
   },
   "20261221-diwaniya-ep012-polite-ai": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261221-diwaniya-ep012-polite-ai/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261221-diwaniya-ep012-polite-ai/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261221-diwaniya-ep012-polite-ai/cover.jpg",
+    "container_id": "17877906129696607"
   }
 }
