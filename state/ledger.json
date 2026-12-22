@@ -350,10 +350,13 @@
     "published_at": "2026-12-21T09:44:00+00:00"
   },
   "20261222-majlis-ep012-umm-budget": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261222-majlis-ep012-umm-budget/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261222-majlis-ep012-umm-budget/cover.jpg",
-    "container_id": "17878094598696607"
+    "container_id": "17878094598696607",
+    "media_id": "18592202008072707",
+    "permalink": "https://www.instagram.com/reel/DhPoMzJoKLx/",
+    "published_at": "2026-12-22T08:31:13+00:00"
   }
 }
