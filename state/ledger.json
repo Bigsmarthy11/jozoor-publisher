@@ -360,10 +360,13 @@
     "published_at": "2026-12-22T08:31:13+00:00"
   },
   "20261223-sticky-ep011-vending-machine": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261223-sticky-ep011-vending-machine/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261223-sticky-ep011-vending-machine/cover.jpg",
-    "container_id": "17878300272696607"
+    "container_id": "17878300272696607",
+    "media_id": "18122459990608076",
+    "permalink": "https://www.instagram.com/reel/DhSLHddBC5m/",
+    "published_at": "2026-12-23T08:14:51+00:00"
   }
 }
