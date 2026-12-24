@@ -370,9 +370,10 @@
     "published_at": "2026-12-23T08:14:51+00:00"
   },
   "20261224-diwaniya-ep013-live-podcast": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261224-diwaniya-ep013-live-podcast/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261224-diwaniya-ep013-live-podcast/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261224-diwaniya-ep013-live-podcast/cover.jpg",
+    "container_id": "17878506120696607"
   }
 }
