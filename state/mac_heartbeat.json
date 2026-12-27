@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T01:54:53+00:00",
+  "at": "2026-12-27T14:52:23+00:00",
   "ready_scripts": 2,
-  "last_log": "[2026-12-27 05:54:53] queue already holds 2 unposted items (>= 2); nothing to do"
+  "last_log": "[2026-12-27 18:52:23] run aborted: git pull -q failed: fatal: unable to access 'https://github.com/Bigsmarthy11/jozoor-publisher.git/': Could not resolve host: github.com"
 }
