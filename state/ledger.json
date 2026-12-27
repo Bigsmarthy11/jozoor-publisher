@@ -380,9 +380,10 @@
     "published_at": "2026-12-24T09:41:48+00:00"
   },
   "20261225-majlis-ep013-open-bonnet": {
-    "status": "HOSTED",
-    "attempts": 0,
+    "status": "CONTAINER",
+    "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261225-majlis-ep013-open-bonnet/video.mp4",
-    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261225-majlis-ep013-open-bonnet/cover.jpg"
+    "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261225-majlis-ep013-open-bonnet/cover.jpg",
+    "container_id": "17879123289696607"
   }
 }
