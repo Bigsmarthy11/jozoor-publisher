@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T14:52:23+00:00",
+  "at": "2026-12-29T14:38:25+00:00",
   "ready_scripts": 2,
-  "last_log": "[2026-12-27 18:52:23] run aborted: git pull -q failed: fatal: unable to access 'https://github.com/Bigsmarthy11/jozoor-publisher.git/': Could not resolve host: github.com"
+  "last_log": "[2026-12-29 18:38:25] run aborted: git pull -q failed: fatal: unable to access 'https://github.com/Bigsmarthy11/jozoor-publisher.git/': Could not resolve host: github.com"
 }
