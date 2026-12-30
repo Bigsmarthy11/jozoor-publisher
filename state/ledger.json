@@ -390,10 +390,13 @@
     "published_at": "2026-12-27T08:16:35+00:00"
   },
   "20261226-sticky-ep012-standing-desk": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261226-sticky-ep012-standing-desk/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261226-sticky-ep012-standing-desk/cover.jpg",
-    "container_id": "17879678505696607"
+    "container_id": "17879678505696607",
+    "media_id": "17926039734240208",
+    "permalink": "https://www.instagram.com/reel/DhkLJZRh7Q9/",
+    "published_at": "2026-12-30T08:01:28+00:00"
   }
 }
