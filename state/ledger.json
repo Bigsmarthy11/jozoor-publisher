@@ -400,7 +400,7 @@
     "published_at": "2026-12-30T08:01:28+00:00"
   },
   "20261231-majlis-ep014-missed-call": {
-    "status": "CONTAINER",
+    "status": "PUBLISHING",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261231-majlis-ep014-missed-call/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20261231-majlis-ep014-missed-call/cover.jpg",
