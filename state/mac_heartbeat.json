@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T12:28:00+00:00",
+  "at": "2026-12-31T18:47:09+00:00",
   "ready_scripts": 0,
-  "last_log": "[2026-12-31 16:28:00] run aborted: git pull -q failed: fatal: unable to access 'https://github.com/Bigsmarthy11/jozoor-publisher.git/': Could not resolve host: github.com"
+  "last_log": "[2026-12-31 22:47:08] script bank is empty: no READY scripts. Add scripts (see SCRIPT_BANK.md)"
 }
