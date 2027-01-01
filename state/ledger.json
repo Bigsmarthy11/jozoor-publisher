@@ -410,10 +410,13 @@
     "published_at": "2026-12-31T10:55:31+00:00"
   },
   "20270101-sticky-ep013-birthday-candles": {
-    "status": "PUBLISHING",
+    "status": "PUBLISHED",
     "attempts": 1,
     "video_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20270101-sticky-ep013-birthday-candles/video.mp4",
     "cover_url": "https://bigsmarthy11.github.io/jozoor-publisher/queue/20270101-sticky-ep013-birthday-candles/cover.jpg",
-    "container_id": "17880150339696607"
+    "container_id": "17880150339696607",
+    "media_id": "17925974169535580",
+    "permalink": "https://www.instagram.com/reel/Dhpdy1cJ039/",
+    "published_at": "2027-01-01T09:20:35+00:00"
   }
 }
